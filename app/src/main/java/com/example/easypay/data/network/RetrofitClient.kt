@@ -10,7 +10,7 @@ import java.util.concurrent.TimeUnit
 
 object RetrofitClient {
     // On Linux with Docker Desktop, use the host's LAN IP address to ensure reliable connection from QEMU
-    private const val BASE_URL = "http://192.168.5.205:8000/api/v1/"
+    private val BASE_URL = com.example.easypay.BuildConfig.BASE_URL
 
     private var retrofit: Retrofit? = null
 

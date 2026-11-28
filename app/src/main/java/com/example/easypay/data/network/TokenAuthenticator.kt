@@ -16,7 +16,7 @@ import android.util.Log
 class TokenAuthenticator(private val tokenManager: TokenManager) : Authenticator {
 
     // On Linux with Docker Desktop, use the host's LAN IP address
-    private val BASE_URL = "http://192.168.5.205:8000/api/v1/"
+    private val BASE_URL = com.example.easypay.BuildConfig.BASE_URL
 
     override fun authenticate(route: Route?, response: Response): Request? {
         // Prevent infinite loops if the refresh call itself returns 401
