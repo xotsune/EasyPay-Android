@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Swiss minimalist geometric grid & banking card emblem -->
+    <path
+        android:pathData="M24,24 L176,24 L176,176 L24,176 Z"
+        android:fillColor="#1D4ED8"
+        android:fillAlpha="0.06"
+        android:strokeColor="#1D4ED8"
+        android:strokeAlpha="0.22"
+        android:strokeWidth="1.5" />
+    <path
+        android:pathData="M100,24 L100,176 M24,100 L176,100"
+        android:strokeColor="#1D4ED8"
+        android:strokeAlpha="0.14"
+        android:strokeWidth="1" />
+    <!-- Back architectural card -->
+    <path
+        android:pathData="M48,74 L144,74 C149.5,74 154,78.5 154,84 L154,136 C154,141.5 149.5,146 144,146 L48,146 C42.5,146 38,141.5 38,136 L38,84 C38,78.5 42.5,74 48,74 Z"
+        android:fillColor="#1D4ED8"
+        android:fillAlpha="0.18" />
+    <!-- Primary obsidian Swiss banking card -->
+    <path
+        android:pathData="M60,54 L156,54 C161.5,54 166,58.5 166,64 L166,118 C166,123.5 161.5,128 156,128 L60,128 C54.5,128 50,123.5 50,118 L50,64 C50,58.5 54.5,54 60,54 Z"
+        android:fillColor="#0F172A" />
+    <!-- Accent bar -->
+    <path
+        android:pathData="M64,72 L96,72 L96,78 L64,78 Z"
+        android:fillColor="#60A5FA" />
+    <!-- Tabular balance lines -->
+    <path
+        android:pathData="M64,96 L124,96 L124,102 L64,102 Z"
+        android:fillColor="#FFFFFF" />
+    <path
+        android:pathData="M64,110 L92,110 L92,114 L64,114 Z"
+        android:fillColor="#94A3B8" />
+</vector>
